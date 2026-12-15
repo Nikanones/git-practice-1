@@ -1,0 +1,12 @@
+body {
+    background-color: #eef6ff;
+}
+
+h1 {
+    color: darkblue;
+}
+
+img {
+    border: 3px solid lightblue;
+    padding: 5px;
+}
